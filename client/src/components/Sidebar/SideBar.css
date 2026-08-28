@@ -1,0 +1,40 @@
+.sidebar {
+  height: 100vh;
+  width: 230px;
+  padding: 29px 14px 24px 14px;
+  background-color: #0b151f;
+  border-right: 3px solid #1a2631;
+}
+
+.sidebar-heading {
+  display: flex;
+  justify-content: center;
+  padding: 0px 6px 40px 6px;
+}
+
+.sidebar-heading h1 {
+  color: #f7f9fb;
+  font-size: 21px;
+  font-weight: bold;
+}
+
+.navbar {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.navbar-element {
+  padding: 0px 14px;
+  height: 54px;
+}
+
+.navbar-element a {
+  color: #eef3f7;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 400;
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}

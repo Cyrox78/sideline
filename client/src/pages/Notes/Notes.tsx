@@ -1,0 +1,7 @@
+import "./Notes.css";
+
+const Notes = () => {
+  return <div className=""></div>;
+};
+
+export default Notes;

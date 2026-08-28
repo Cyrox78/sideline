@@ -1,0 +1,64 @@
+.home-overview-container {
+  display: grid;
+  gap: 20px;
+  height: 150px;
+  grid-template-columns: repeat(5, 1fr);
+  margin-top: 20px;
+}
+
+.home-overview-container-item {
+  background-color: #1f2c38;
+  border-radius: 14px;
+  box-shadow: 0px 18px 40px rgba(0, 0, 0, 0.16);
+  padding: 20px 22px;
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.home-overview-container-logo-box {
+  width: 45px;
+  height: 45px;
+  border-radius: 11px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.overview-box-green {
+  color: #6df353;
+  background-color: #2cb45b14;
+}
+
+.home-overview-container-label {
+  color: #c4ced8;
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.home-overview-container-value {
+  color: #f7f9fb;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.home-overview-container-text-box {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.overview-box-yellow {
+  color: #ffb80c;
+  background-color: #ffb80c12;
+}
+
+.overview-box-red {
+  color: #ff4c4c;
+  background-color: #ff4c4c1a;
+}
+
+.overview-box-blue {
+  color: #4e8cff;
+  background-color: #4e8cff14;
+}

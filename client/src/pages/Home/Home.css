@@ -1,0 +1,75 @@
+.home {
+  height: 100vh;
+  padding: 28px 25px;
+  background-color: #111c27;
+  flex: 1;
+  min-width: 0;
+}
+
+.home-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.home-heading h1 {
+  font-size: 34px;
+  font-weight: bold;
+  color: #f7f9fb;
+}
+
+.home-heading p {
+  font-size: 16px;
+  font-weight: 400;
+  color: #9aa7b6;
+}
+
+.home-development-and-top-player-section {
+  display: grid;
+  height: 390px;
+  grid-template-columns: repeat(2, 1fr);
+  margin-top: 18px;
+  gap: 20px;
+}
+
+.market-value-evolution-card {
+  padding: 24px 22px;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: 0px 18px 40px rgba(0, 0, 0, 0.16);
+  background-color: #1f2c38;
+}
+
+.market-value-evolution-card-header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.market-value-evolution-card-header-left h2 {
+  color: #f7f9fb;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.market-value-evolution-card-header-right {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-end;
+}
+
+.market-value {
+  font-size: 20px;
+  font-weight: bold;
+  color: #f7f9fb;
+}
+
+.market-value-percent {
+  font-size: 12px;
+  font-weight: 400;
+  color: #42db70;
+  display: flex;
+  align-items: center;
+}
